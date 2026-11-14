@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00B4D8&center=true&vCenter=true&width=520&lines=CS+Student+%40+AASTMT;C+%7C+C%2B%2B+%7C+Python+%7C+Java;DSA+Practitioner" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00B4D8&center=true&vCenter=true&width=520&lines=SWE+Student+%40+AASTMT;C+%7C+C%2B%2B+%7C+Python+%7C+Java;Problem+Solver" alt="Typing SVG" />
 </p>
 
 ---
